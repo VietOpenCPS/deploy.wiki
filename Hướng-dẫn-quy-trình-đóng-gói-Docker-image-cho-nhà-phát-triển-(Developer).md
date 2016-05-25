@@ -28,7 +28,8 @@ Link tài liệu tham khảo cài đặt: https://docs.docker.com/installation/c
 
 
 ### Đóng gói ứng dụng OpenCPS sử dụng Docker image  
-
+* Link sourse Dockerfile: https://github.com/VietOpenCPS/deploy/blob/master/Dockerize-OpenCPS/docker-image/Dockerfile  
+* Link sourse Docker-Compose: https://github.com/VietOpenCPS/deploy/blob/master/Dockerize-OpenCPS/docker-compose/docker-compose.yml  
 * Viết Dockerfile để đóng gói ứng dụng OpenCPS, bao gồm các thành phần   
     *  Java 7  
     *  Ứng dụng OpenCPS  
