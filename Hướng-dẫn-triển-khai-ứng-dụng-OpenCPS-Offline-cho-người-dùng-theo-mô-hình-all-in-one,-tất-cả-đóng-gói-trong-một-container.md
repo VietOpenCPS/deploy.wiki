@@ -1,0 +1,25 @@
+# Hướng dẫn triển khai ứng dụng OpenCPS bằng Docker theo mô hình All-in-one, tất cả được đóng gói trong một container  
+
+### Yêu cầu: 
+ * Bản hướng dẫn này hiện tại chỉ sử dụng cho những hệ điều hành chạy Centos 7.  
+ * Sẽ update các bản hướng dẫn triển khai ứng dụng OpenCPS cho những bản HĐH khác trong thời gian tới
+
+### Các thành phần
+* Cài đặt Docker  
+* Cài đặt Docker-compose  
+* Cài đặt svn  
+* Ứng dụng OpenCPS
+
+### Triển khai ứng dụng  
+* Bước 1: Download file script về máy tính  
+  ```#wget https://github.com/VietOpenCPS/deploy/blob/master/Dockerize-OpenCPS/all-in-one-container/opencps-deploy-allinone-container.sh```  
+* Bước 2: Cấp quyền thực thi cho file script  
+  ```#chmod +x opencps-deploy-allinone-container.sh```   
+* Bước 3: Chạy file script. Vì lượng dữ liệu khoảng 500MB nên các bạn phải chờ hơi lâu cho lần đầu  
+  `#./opencps-deploy-allinone-container.sh`     
+* Bước 4: Kiểm tra  
+  * Trên command line:  
+    ```#docker ps```               (Sẽ xuất hiện 2 containers)  
+    ```#netstat -plnt```           (Port 8080 sẽ mở)  
+  * Kiểm tra trên giao diện web, truy cập vào địa chỉ:  
+    * localhost:8080  
