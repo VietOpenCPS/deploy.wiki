@@ -1,4 +1,4 @@
-# Hướng dẫn triển khai ứng dụng OpenCPS Offline  
+# Hướng dẫn triển khai ứng dụng OpenCPS bằng Docker theo mô hình chạy 2 container  
 
 ### Yêu cầu: 
  * Bản hướng dẫn này hiện tại chỉ sử dụng cho những hệ điều hành chạy Centos 7.  
@@ -13,7 +13,7 @@
 ### Triển khai ứng dụng  
 * Bước 1: Download file script về máy tính  
   ```#wget https://raw.githubusercontent.com/VietOpenCPS/deploy/master/Dockerize-OpenCPS/opencps-deploy.sh```  
-* Bước 2: Chiêm quyền thực thi cho file script  
+* Bước 2: Cấp quyền thực thi cho file script  
   ```#chmod +x opencps-deploy.sh```   
 * Bước 3: Chạy file script. Vì lượng dữ liệu khoảng 500MB nên các bạn phải chờ hơi lâu cho lần đầu  
   `#./opencps-deploy.sh`     
