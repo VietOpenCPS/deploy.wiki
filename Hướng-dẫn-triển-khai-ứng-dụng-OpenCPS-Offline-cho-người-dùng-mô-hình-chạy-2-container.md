@@ -12,7 +12,7 @@
 
 ### Triển khai ứng dụng  
 * Bước 1: Download file script về máy tính  
-  ```#https://raw.githubusercontent.com/VietOpenCPS/deploy/master/Dockerize-OpenCPS/all-in-two-containers/opencps-deploy.sh```  
+  ```#wget https://raw.githubusercontent.com/VietOpenCPS/deploy/master/Dockerize-OpenCPS/all-in-two-containers/opencps-deploy.sh```  
 * Bước 2: Cấp quyền thực thi cho file script  
   ```#chmod +x opencps-deploy.sh```   
 * Bước 3: Chạy file script. Vì lượng dữ liệu khoảng 500MB nên các bạn phải chờ hơi lâu cho lần đầu  
