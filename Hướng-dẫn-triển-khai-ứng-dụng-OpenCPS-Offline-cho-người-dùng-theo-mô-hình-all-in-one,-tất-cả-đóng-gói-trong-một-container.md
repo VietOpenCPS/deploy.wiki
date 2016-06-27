@@ -12,7 +12,7 @@
 
 ### Triển khai ứng dụng  
 * Bước 1: Download file script về máy tính  
-  ```#wget https://raw.githubusercontent.com/VietOpenCPS/deploy/master/Dockerize-OpenCPS/all-in-one-container/opencps-deploy-allinone-container.sh```  
+  ```#wget https://raw.githubusercontent.com/VietOpenCPS/deploy/master/opencps-dockerize/dockerize-all-in-one-container/opencps-deploy-allinone-container.sh```  
 * Bước 2: Cấp quyền thực thi cho file script  
   ```#chmod +x opencps-deploy-allinone-container.sh```   
 * Bước 3: Chạy file script. Vì lượng dữ liệu khoảng 500MB nên các bạn phải chờ hơi lâu cho lần đầu  
