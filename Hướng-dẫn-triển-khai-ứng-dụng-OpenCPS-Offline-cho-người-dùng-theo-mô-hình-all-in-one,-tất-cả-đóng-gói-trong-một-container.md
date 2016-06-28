@@ -3,6 +3,9 @@
 ### Yêu cầu: 
  * Bản hướng dẫn này hiện tại sử dụng cho những hệ điều hành chạy Centos 7, Ubuntu, Fedora.  
  * Sẽ update các bản hướng dẫn triển khai ứng dụng OpenCPS cho những bản HĐH khác trong thời gian tới
+ * Hãy đảm bảo các port dịch vụ sau của server chưa được sử dụng: 
+   * 8080
+   * 3306
 
 ### Các thành phần
 * Cài đặt Docker  
