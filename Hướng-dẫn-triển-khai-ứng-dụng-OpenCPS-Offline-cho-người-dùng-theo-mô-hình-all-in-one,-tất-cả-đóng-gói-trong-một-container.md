@@ -23,7 +23,7 @@
   `#./opencps-deploy-allinone-container.sh`     
 * Bước 5: Kiểm tra  
   * Trên command line:  
-    ```#docker ps```               (Sẽ xuất hiện 2 containers)  
+    ```#docker ps```               (Sẽ xuất hiện 1 containers)  
     ```#netstat -plnt```           (Port 8080 sẽ mở)  
   * Kiểm tra trên giao diện web, truy cập vào địa chỉ:  
     * localhost:8080  
