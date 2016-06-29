@@ -24,6 +24,9 @@
   ```#chmod +x opencps-deploy-allinone-container.sh```   
 * Bước 4: Chạy file script. Vì lượng dữ liệu khoảng 500MB nên các bạn phải chờ hơi lâu cho lần đầu  
   `#./opencps-deploy-allinone-container.sh`     
+  `_Chú ý:_`  
+  Trong qúa trình chạy script, nếu tên thư mục download đã tồn tại trước đó thì để chạy tiếp script các bạn phải chọn "y" để tiếp tục.  
+  Các file trong thư mục mới này sẽ đè lên các file trong thư mục cũ.
 * Bước 5: Kiểm tra  
   * Trên command line:  
     ```#docker ps```               (Sẽ xuất hiện 1 containers)  
