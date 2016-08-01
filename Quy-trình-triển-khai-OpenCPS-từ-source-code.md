@@ -197,4 +197,6 @@ netstat -anp |grep 8080
 
 
 Sau đó thử truy cập và test xem OpenCPS có hoạt động tốt hay không bằng đường dẫn
+
+
 http://[ip-server]:8080
