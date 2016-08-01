@@ -7,6 +7,10 @@ Nội dung chính của bài viết bao gồm 4 phần:
 * Build các file .war từ source code
 * Cài đặt MariaDB 10.1 và import CSDL của OpenCPS
 
+### Môi trường cài đặt:
+- Hardward requirement: Ram tối thiểu 4GB, HDD 50gb.
+- Database version: MariaDB 10.1 (Stable)
+- OS: Centos 7.2
 
 ### 1 - Cài đặt Oracle JDK 1u79, Ant 1.9.7 và các required packages
 Cài đặt các require packages cần thiết
@@ -172,5 +176,20 @@ Tạo Database opencps, sau đó import CSDL (trong /opt/opencps/db_script/openc
 mysql -uroot -p -e "create database opencps;"
 mysql -uroot -p opencps < /opt/opencps/db_script/opencps_portal.sql
 ```
+Tắt Selinux và mở port 8080 cho firewall trước khi chạy Liferay
+```
+setenforce 0
 
+firewall-cmd --permanent --new-zone=opencps
+firewall-cmd --permanent --zone=opencps --add-port=8080/tcp
+firewall-cmd --reload
+```
+Khởi động OpenCPS.
+```
+cd /opt/server/jboss-7.1.1/bin
+./statndalone.sh &
+```
 ***
+Đến đây là công việc triển khai OpenCPS đã hoàn tất. Bạn có thể sử dụng câu lệnh netstat -anp |grep 8080 để biết WebServer đã chạy và lắng nghe trên cổng 8080 
+Sau đó thử truy cập và test xem OpenCPS có hoạt động tốt hay không bằng đường dẫn
+http://[ip-server]:8080
