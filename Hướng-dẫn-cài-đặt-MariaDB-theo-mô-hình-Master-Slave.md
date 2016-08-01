@@ -1,4 +1,3 @@
-# Tài liệu hướng dẫn chi tiết các bước cài đặt MariaDB theo mô hình Master/Slave.
 ###Môi trường cài đặt:
 - Database version: MariaDB 10.1 (Stable)
 - OS: Centos 7.2
