@@ -190,7 +190,10 @@ cd /opt/server/jboss-7.1.1/bin
 ./statndalone.sh &
 ```
 ***
-Đến đây là công việc triển khai OpenCPS đã hoàn tất. Bạn có thể sử dụng câu lệnh netstat -anp |grep 8080 để biết WebServer đã chạy và lắng nghe trên cổng 8080.
+Đến đây là công việc triển khai OpenCPS đã hoàn tất. Bạn có thể sử dụng câu lệnh sau để biết WebServer đã chạy và lắng nghe trên cổng 8080.
+```
+netstat -anp |grep 8080
+```
 
 
 Sau đó thử truy cập và test xem OpenCPS có hoạt động tốt hay không bằng đường dẫn
