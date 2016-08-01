@@ -52,6 +52,7 @@ sed -i 's/jboss.bind.address.management:127.0.0.1/jboss.bind.address.management:
 sed -i 's/jboss.bind.address:127.0.0.1/jboss.bind.address:0.0.0.0/g'  /opt/server/jboss-7.1.1/standalone/configuration/standalone.xml
 sed -i 's/jboss.bind.address.unsecure:127.0.0.1/jboss.bind.address.unsecure:0.0.0.0/g'  /opt/server/jboss-7.1.1/standalone/configuration/standalone.xml
 sed -i 's/deployment-timeout="120"/deployment-timeout="6000"/g'  /opt/server/jboss-7.1.1/standalone/configuration/standalone.xml
+sed -i 's/MaxPermSize=256m/MaxPermSize=4096m/g'  /opt/server/jboss-7.1.1/bin/standalone.conf
 ```
 Tải và giải nén Liferay Plugins SDK 6.2 vào thư mục /opt và đổi tên thành folder "sdk"
 ```
