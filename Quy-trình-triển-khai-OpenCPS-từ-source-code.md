@@ -82,6 +82,7 @@ echo 'app.server.jboss.dir = ${app.server.parent.dir}/'$servertype >> /opt/openc
 echo 'app.server.jboss.deploy.dir = ${app.server.jboss.dir}/deploy' >> /opt/opencps/build.${user}.properties
 echo 'app.server.jboss.lib.global.dir = ${app.server.jboss.dir}/modules/com/liferay/portal/main' >> /opt/opencps/build.${user}.properties
 echo 'app.server.jboss.portal.dir = ${app.server.jboss.dir}/standalone/deployments/ROOT.war' >> /opt/opencps/build.${user}.properties
+echo 'company.default.locale=vi_VN' >> /opt/server/portal-setup-wizard.properties
 ```
 ### 3 - Build các file .war từ source code (folder /opt/opencps)
 Add hostname của server vào /etc/hosts
@@ -93,6 +94,12 @@ Download thư viện sử dụng cho việc build file .war và
 ```
 cd /tmp/ && wget --no-check-certificate --progress=bar:force https://www.dropbox.com/s/ya1alwnyrl3nabz/warlib.tar.gz 2>&1 | progressfilt && tar zxvf warlib.tar.gz > /dev/null 2>&1 && \cp -rf /tmp/lib/* /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/lib/ && rm -rf /tmp/lib/ warlib.tar.gz
 wget --no-check-certificate -q https://www.dropbox.com/s/scbtu14kz51jvet/build-common-plugin.xml -O /opt/opencps/build-common-plugin.xml
+cd /opt/server/jboss-7.1.1/modules/com/liferay/portal/main/ && wget --no-check-certificate https://www.dropbox.com/s/290n49dhjnbkbc2/portal-service.jar
+```
+Chỉnh sửa file /opt/opencps/build.properties bằng 2 câu lệnh sau
+```
+sed -i -e "s/ant.build.javac.source=1.6/ant.build.javac.source=1.7/" /opt/opencps/build.properties
+sed -i -e "s/ant.build.javac.target=1.6/ant.build.javac.target=1.7/" /opt/opencps/build.properties
 ```
 Chạy các câu lệnh sau để Build Service. Lưu ý khi chạy 2 câu lệnh đầu tiên, hệ thống sẽ báo ECJ not install và sẽ tự động cài ECJ, không cần phải lo lắng, cứ tiếp tục chạy các câu lệnh tiếp theo.
 ```
@@ -118,11 +125,6 @@ ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
 
 \cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/usermgt/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
 ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
-```
-Chỉnh sửa file /opt/opencps/build.properties bằng 2 câu lệnh sau
-```
-sed -i -e "s/ant.build.javac.source=1.6/ant.build.javac.source=1.7/" /opt/opencps/build.properties
-sed -i -e "s/ant.build.javac.target=1.6/ant.build.javac.target=1.7/" /opt/opencps/build.properties
 ```
 Sử dụng Ant để build ra file war đầu tiên - OpenCPS-porlet.war
 ```
