@@ -103,28 +103,28 @@ sed -i -e "s/ant.build.javac.target=1.6/ant.build.javac.target=1.7/" /opt/opencp
 ```
 Chạy các câu lệnh sau để Build Service. Lưu ý khi chạy 2 câu lệnh đầu tiên, hệ thống sẽ báo ECJ not install và sẽ tự động cài ECJ, không cần phải lo lắng, cứ tiếp tục chạy các câu lệnh tiếp theo.
 ```
-\cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/accountmgt/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
-ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
+ \cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/accountmgt/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
+ ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
 
-ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
+ ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
 
-\cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/datamgt/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
-ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
+ \cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/datamgt/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
+ ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
 
-\cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/processmgt/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
-ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
+ \cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/processmgt/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
+ ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
 
-\cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/dossiermgt/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
-ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
+ \cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/paymentmgt/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
+ ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
 
-\cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/paymentmgt/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
-ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
+ \cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/dossiermgt/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
+ ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
 
-\cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/servicemgt/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
-ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
+ \cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/servicemgt/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
+ ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
 
-\cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/usermgt/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
-ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
+ \cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/usermgt/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
+ ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
 ```
 Sử dụng Ant để build ra file war đầu tiên - OpenCPS-porlet.war
 ```
