@@ -114,16 +114,19 @@ Chạy các câu lệnh sau để Build Service. Lưu ý khi chạy 2 câu lện
  \cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/processmgt/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
  ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
 
- \cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/paymentmgt/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
+ \cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/dossiermgt/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
  ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
 
- \cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/dossiermgt/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
+ \cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/paymentmgt/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
  ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
 
  \cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/servicemgt/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
  ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
 
  \cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/usermgt/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
+ ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
+
+ \cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/api/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
  ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
 ```
 Sử dụng Ant để build ra file war đầu tiên - OpenCPS-porlet.war
