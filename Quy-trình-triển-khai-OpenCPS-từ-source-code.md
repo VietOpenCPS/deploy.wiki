@@ -128,6 +128,15 @@ Chạy các câu lệnh sau để Build Service. Lưu ý khi chạy 2 câu lện
 
  \cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/api/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
  ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
+
+\cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/holidayconfig/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
+ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
+
+\cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/statisticsmgt/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
+ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
+
+cd /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/api/service/base/ && curl -J --insecure https://drive.fds.vn/index.php/s/nKDjjecPo8DQW9n -O /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/api/service/base/ApiServiceLocalServiceBaseImpl.java
+
 ```
 Sử dụng Ant để build ra file war đầu tiên - OpenCPS-porlet.war
 ```
