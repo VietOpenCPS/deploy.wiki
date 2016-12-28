@@ -92,7 +92,7 @@ echo '120.0.0.1  '$hname >> /etc/hosts
 ```
 Download thư viện sử dụng cho việc build file .war và 
 ```
-cd /tmp/ && curl -J -O --insecure https://drive.fds.vn/index.php/s/J2SJgzRDBzOguMn 2>&1 | progressfilt && unzip lib.zip > /dev/null 2>&1 && \cp -rf /tmp/lib/* /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/lib/ && rm -rf /tmp/lib/ warlib.tar.gz
+cd /tmp/ && curl -J -O --insecure https://drive.fds.vn/index.php/s/J2SJgzRDBzOguMn/download 2>&1 | progressfilt && unzip lib.zip > /dev/null 2>&1 && \cp -rf /tmp/lib/* /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/lib/ && rm -rf /tmp/lib/ warlib.tar.gz
 wget --no-check-certificate -q https://www.dropbox.com/s/scbtu14kz51jvet/build-common-plugin.xml -O /opt/opencps/build-common-plugin.xml
 cd /opt/server/jboss-7.1.1/modules/com/liferay/portal/main/ && wget --no-check-certificate https://www.dropbox.com/s/290n49dhjnbkbc2/portal-service.jar
 ```
@@ -132,10 +132,7 @@ Chạy các câu lệnh sau để Build Service. Lưu ý khi chạy 2 câu lện
 \cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/holidayconfig/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
 ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
 
-\cp -rf /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/statisticsmgt/dao/service.xml /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/
-ant -buildfile /opt/opencps/portlets/opencps-portlet/build.xml build-service
-
-cd /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/api/service/base/ && curl -J --insecure https://drive.fds.vn/index.php/s/nKDjjecPo8DQW9n -O /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/api/service/base/ApiServiceLocalServiceBaseImpl.java
+cd /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/api/service/base/ && curl -J --insecure https://drive.fds.vn/index.php/s/nKDjjecPo8DQW9n/download -O /opt/opencps/portlets/opencps-portlet/docroot/WEB-INF/src/org/opencps/api/service/base/ApiServiceLocalServiceBaseImpl.java
 
 ```
 Sử dụng Ant để build ra file war đầu tiên - OpenCPS-porlet.war
